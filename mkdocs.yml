@@ -1,0 +1,25 @@
+site_name: ImmPort Curation Tool
+site_description: Documentation for generating ImmPort Lab Tests and Assessments templates
+
+docs_dir: documentation
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - Installation: Installation.md
+  - Example Data: Example-Files-Overview.md
+  - Preparing and Preprocessing Files: Preparing-and-Preprocessing-Files.md
+  - Using the Application: Using-the-Application.md
+  - Frequently Asked Questions (FAQ): FAQ.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - tables
