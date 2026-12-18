@@ -145,7 +145,7 @@ This column is recommended when pertinent, but not required.
 The other columns in the file are typically data columns that correspond to the questions asked on the CRF. These columns should all be specified in the data dictionary, with additional information (e.g., location, verbatim question) filled in when relevant.
 
 ### Example Study Files
-Below is an example of a study file that aligns with the [example data dictionary](Preparing-and-Preprocessing-Files.md#Example-Data-Dictionary) above:  
+Below is an example of a study file that aligns with the [example data dictionary](Preparing-and-Preprocessing-Files.md#example-data-dictionary) above:  
 
 | SUBJ | LOCA     | DATE  | TIME  | VISIT | SEVR | SKIN | ORAL | GIRE | FAM | AGE | PSTR | PSTD | PSTT |
 |------|----------|-------|-------|-------|------|------|------|------|-----|-----|------|------|------|
