@@ -11,7 +11,7 @@ Each of the functional tabs (*ImmPort Files*, *Data Dictionary*, *Study Files*, 
 - *Reset*: Clears all inputs and resets the tab – useful when switching files or modifying parameters.
 - *Help*: Offers detailed guidance specific to each tab, including explanations of upload requirements and parameter options.
 
-If you have any difficulties with uploading files or if the outputted template is incorrect, please go to [Issues](https://github.com/AndorfLab/ImmPort-Curation-Tool/issues), select 'New Issue', and write about the problem with as much detail as possible. 
+If you have any difficulties with uploading files or if the outputted template is incorrect, please go to [GitHub Issues](https://github.com/AndorfLab/ImmPort-Curation-Tool/issues), select 'New Issue', and describe the problem in as much detail as possible.
 
 ## Uploading ImmPort Files
 The *1. ImmPort Files* tab is where the previously completed ImmPort templates should be uploaded. The tool allows the user to either upload each template separately (planned_visit, study_file, and protocol) or upload them combined within a ZIP file. 
@@ -37,7 +37,7 @@ If there was an issue with the upload, a warning message telling the user to sel
 <img width="526" height="182" alt="image" src="https://github.com/user-attachments/assets/abcf3c3a-52e3-42c8-8ea8-cd549633b76f" />
 <hr>
 
-Please find more information about the required file formats in the [Generating ImmPort Files](Preparing-and-Preprocessing-Files.md#Generating-ImmPort-Files) section. 
+Please find more information about the required file formats in the [Generating ImmPort Files](Preparing-and-Preprocessing-Files.md#generating-immport-files) section. 
 
 ## Uploading the Data Dictionary
 The middle tab, *2. Data Dictionary*, is where the curated data dictionary should be uploaded. 
@@ -56,7 +56,7 @@ If the data dictionary did not successfully load, the button will change to 'Loa
 <img width="493" height="157" alt="image" src="https://github.com/user-attachments/assets/3cb7e7e4-10e5-4e6d-acc7-d75fd5b04a1c" />
 <hr>
 
-Please find more information about how to curate the data dictionary in the [Curating the Data Dictionary](Preparing-and-Preprocessing-Files.md#Curating-the-Data-Dictionary) section. 
+Please find more information about how to curate the data dictionary in the [Curating the Data Dictionary](Preparing-and-Preprocessing-Files.md#curating-the-data-dictionary) section. 
 
 ## Uploading Study Files
 The next tab, *3. Study Files*, is where the study-specific files are uploaded. 
@@ -125,5 +125,5 @@ If there was an error creating one or more templates, the button will say 'Error
 <img width="494" height="352" alt="image" src="https://github.com/user-attachments/assets/91b0666c-2e83-4495-9616-2c6de3b91fe5" />
 <hr>
 
-Please find more information about the study files in the [Gathering Study Files](Preparing-and-Preprocessing-Files.md#Gathering-Study-Files) section.
+Please find more information about the study files in the [Gathering Study Files](Preparing-and-Preprocessing-Files.md#gathering-study-files) section.
 
