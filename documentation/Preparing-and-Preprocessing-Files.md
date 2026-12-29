@@ -7,7 +7,7 @@ The curation application requires 3 different types of files:
 ## Generating ImmPort Files
 Before generating the *Lab Tests* and *Assessments* templates, you must first gather or create the required ImmPort templates.
 
-The ImmPort files should either be in TXT or CSV format. They can be uploaded separately or in a single ZIP file.
+The ImmPort files should either be in TXT, CSV, or Excel (XLSX) format. They can be uploaded separately or in a single ZIP file.
 
 If using a study already published in ImmPort:
 - The file that ends with *_Tab.zip* should be downloaded from the public study page.
@@ -57,7 +57,7 @@ The examples below show the public download format.
 ## Curating the Data Dictionary
 The tool also requires a data dictionary that has been curated to conform to certain standards. This data dictionary links variables in the study files to fields in the *Assessments* and *Lab Tests* templates. While many clinical trials already include a data dictionary, some additional curation is required for use with this tool.
 
-The data dictionary should either be a TXT or CSV file. The data dictionary template can be downloaded [here](../Templates/data-dictionary-template.csv). 
+The data dictionary should either be a TXT, CSV, or Excel (XLSX) file. The data dictionary template can be downloaded [here](../Templates/data-dictionary-template.csv). 
 
 ### Required Columns
 The first six columns are required and must all be present in the curated data dictionary. The first three columns ("Table Name", "Field Name", and "Field Description") should always be filled in. However, the last three ("Code List Values", "Mappings", and "Unit") only need to be filled in when relevant. For example, if a field has no coded values or a unit, those cells can be left blank.
@@ -117,7 +117,7 @@ Below is an example of a curated data dictionary populated with mock data to ill
 ## Gathering Study Files
 Finally, the tool requires study files that are specific to each clinical trial. These files should contain participant-level information that was collected during the study. Each file should correspond to a specific domain (e.g., demographics) and typically represent a specific case report form (CRF). All study files should contain columns representing variables (e.g., subject ID, visit date, measurement values) that are also represented in the curated data dictionary. Each row should contain the data collected from a single individual for a specific date/visit. 
 
-Each study file should either be in TXT or CSV format. All study files should be in a single folder, which will be chosen within the application interface. 
+Each study file should either be in TXT, CSV, or Excel (XLSX) format. All study files should be in a single folder, which will be chosen within the application interface. 
 
 ### Study File Columns
 
