@@ -4,6 +4,8 @@ The curation application requires 3 different types of files:
 2)	Curated data dictionary
 3)	Study files 
 
+It is recommended that all files be uploaded using UTF-8 encoding. 
+
 ## Generating ImmPort Files
 Before generating the *Lab Tests* and *Assessments* templates, you must first gather or create the required ImmPort templates.
 
