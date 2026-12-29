@@ -15,7 +15,7 @@ The [*Lab Tests*](https://docs.immport.org/datasubmission/templatedocumentation/
 
 ## 📚 Documentation
 
-**[View the Full Documentation](https://andorflab.github.io/ImmPort-Curation-Tool/)**
+**[View the full documentation](https://andorflab.github.io/ImmPort-Curation-Tool/)**
 
 The user guide covers:
 
